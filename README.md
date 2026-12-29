@@ -2,19 +2,26 @@
 
 Personal Android AI assistant project.
 
-## Direction
-- Android-first application
-- Kotlin and Android SDK
-- Online-first AI integration
-- User-authorized screen awareness
-- Accessibility-based interaction where Android permits
-- Visible controls for screen sharing and automation
+## Current milestone: Android app foundation
 
-## Development status
-Project initialization. The first milestone is a minimal Android app shell, followed by screen-awareness permissions and a controlled capture session.
+- Native Android application using Kotlin.
+- Online-first architecture; no local model required for the first version.
+- Dark blue interface foundation.
+- Screen awareness and accessibility control are planned as separate, user-authorized capabilities.
+- No credentials or API keys belong in this repository.
 
-## Safety and privacy
-- Screen capture starts only after explicit user consent.
-- The user can stop screen capture at any time.
-- Sensitive or irreversible actions require confirmation.
-- Never commit passwords, API keys, or private credentials.
+## Build
+
+Open this repository in Android Studio, or use the included GitHub Actions workflow to compile a debug APK.
+
+## Roadmap
+
+1. Android app foundation.
+2. User-consented screen capture using MediaProjection.
+3. Accessibility service for supported UI interaction.
+4. AI gateway and task planning.
+5. Action verification, memory, and voice.
+
+## Privacy and safety
+
+Screen capture must be explicitly started by the user and remain visibly controllable. Sensitive or irreversible actions require confirmation. Android and individual apps may restrict what can be captured or controlled.
