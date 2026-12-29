@@ -3,8 +3,13 @@
     <string name="app_name">JARVIS</string>
     <string name="home_subtitle">ผู้ช่วย AI ส่วนตัวบนมือถือ</string>
     <string name="system_status">สถานะระบบ</string>
-    <string name="status_not_connected">ยังไม่ได้เชื่อมต่อ AI และระบบควบคุมหน้าจอ</string>
-    <string name="screen_awareness_coming_soon">ระบบรับรู้หน้าจอ — อยู่ระหว่างพัฒนา</string>
-    <string name="screen_awareness_description">ระบบรับรู้หน้าจอยังไม่พร้อมใช้งานในรุ่นนี้</string>
-    <string name="first_build_note">รุ่นเริ่มต้น 0.1.0\nขั้นแรก: วางโครงสร้างแอป Android ให้พร้อมต่อยอด</string>
+    <string name="status_capture_stopped">ระบบรับรู้หน้าจอยังหยุดอยู่</string>
+    <string name="status_capture_active">กำลังรับภาพหน้าจอในเครื่อง — ยังไม่มีการส่งข้อมูลออก</string>
+    <string name="status_permission_denied">ไม่ได้รับอนุญาตให้จับภาพหน้าจอ</string>
+    <string name="start_screen_awareness">เริ่มรับรู้หน้าจอ</string>
+    <string name="stop_screen_awareness">หยุดรับรู้หน้าจอ</string>
+    <string name="capture_privacy_note">การเริ่มทำงานจะแสดงหน้าต่างอนุญาตจาก Android และมีการแจ้งเตือนค้างไว้ตลอดช่วงจับภาพ รุ่นนี้ประมวลผลภาพในเครื่องและทิ้งเฟรมทันที ยังไม่บันทึกหรือส่งภาพออกเครือข่าย</string>
+    <string name="capture_notification_channel">สถานะการรับรู้หน้าจอ</string>
+    <string name="capture_notification_title">JARVIS กำลังรับรู้หน้าจอ</string>
+    <string name="capture_notification_text">แตะหยุดจากแอปหรือการแจ้งเตือนเพื่อสิ้นสุด</string>
 </resources>
