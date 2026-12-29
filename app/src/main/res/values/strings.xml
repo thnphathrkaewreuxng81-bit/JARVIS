@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">JARVIS</string>
+    <string name="home_subtitle">ผู้ช่วย AI ส่วนตัวบนมือถือ</string>
+    <string name="system_status">สถานะระบบ</string>
+    <string name="status_not_connected">ยังไม่ได้เชื่อมต่อ AI และระบบควบคุมหน้าจอ</string>
+    <string name="screen_awareness_coming_soon">ระบบรับรู้หน้าจอ — อยู่ระหว่างพัฒนา</string>
+    <string name="screen_awareness_description">ระบบรับรู้หน้าจอยังไม่พร้อมใช้งานในรุ่นนี้</string>
+    <string name="first_build_note">รุ่นเริ่มต้น 0.1.0\nขั้นแรก: วางโครงสร้างแอป Android ให้พร้อมต่อยอด</string>
+</resources>
