@@ -93,16 +93,21 @@ class ScreenCaptureService : Service() {
             }, null)
         }
 
-        virtualDisplay = projection?.createVirtualDisplay(
+        val activeProjection = projection
+            ?: throw IllegalStateException("MediaProjection was not created")
+        val surface = imageReader?.surface
+            ?: throw IllegalStateException("Screen capture surface was not created")
+
+        virtualDisplay = activeProjection.createVirtualDisplay(
             "JARVIS-ScreenAwareness",
             width,
             height,
             density,
             DisplayManager.VIRTUAL_DISPLAY_FLAG_AUTO_MIRROR,
-            imageReader?.surface,
+            surface,
             null,
             null
-        )
+        ) ?: throw IllegalStateException("VirtualDisplay could not be created")
     }
 
     private fun stopCapture() {
