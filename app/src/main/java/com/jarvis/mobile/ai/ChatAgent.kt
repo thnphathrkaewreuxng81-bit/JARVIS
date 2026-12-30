@@ -16,7 +16,7 @@ class ChatAgent(
                 role = ModelMessage.Role.SYSTEM,
                 content = SYSTEM_INSTRUCTION
             )
-        ) + conversation.filter { it.role != ModelMessage.Role.SYSTEM }
+        ) + conversation.filter { it.role != ModelMessage.Role.SYSTEM }.takeLast(19)
 
         return gateway.reply(context, userText)
     }
